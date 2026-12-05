@@ -19,7 +19,7 @@ import (
 // checks if the V2EmailsGet200Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2EmailsGet200Response{}
 
-// V2EmailsGet200Response Success
+// V2EmailsGet200Response struct for V2EmailsGet200Response
 type V2EmailsGet200Response struct {
 	Data                 []Email                                      `json:"data"`
 	Pagination           V2ObjectsObjectViewsGet200ResponsePagination `json:"pagination"`

@@ -19,7 +19,7 @@ import (
 // checks if the V2ObjectsObjectPatch403Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2ObjectsObjectPatch403Response{}
 
-// V2ObjectsObjectPatch403Response Forbidden
+// V2ObjectsObjectPatch403Response struct for V2ObjectsObjectPatch403Response
 type V2ObjectsObjectPatch403Response struct {
 	StatusCode           float32 `json:"status_code"`
 	Type                 string  `json:"type"`

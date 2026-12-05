@@ -19,7 +19,7 @@ import (
 // checks if the V2WebhooksGet200Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2WebhooksGet200Response{}
 
-// V2WebhooksGet200Response Success
+// V2WebhooksGet200Response struct for V2WebhooksGet200Response
 type V2WebhooksGet200Response struct {
 	Data                 []V2WebhooksGet200ResponseDataInner `json:"data"`
 	AdditionalProperties map[string]interface{}

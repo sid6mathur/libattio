@@ -19,7 +19,7 @@ import (
 // checks if the V2ActivitiesPost200Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2ActivitiesPost200Response{}
 
-// V2ActivitiesPost200Response Success
+// V2ActivitiesPost200Response struct for V2ActivitiesPost200Response
 type V2ActivitiesPost200Response struct {
 	Data                 Activity `json:"data"`
 	AdditionalProperties map[string]interface{}

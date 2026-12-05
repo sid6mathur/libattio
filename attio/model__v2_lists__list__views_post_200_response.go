@@ -19,7 +19,7 @@ import (
 // checks if the V2ListsListViewsPost200Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2ListsListViewsPost200Response{}
 
-// V2ListsListViewsPost200Response Success
+// V2ListsListViewsPost200Response struct for V2ListsListViewsPost200Response
 type V2ListsListViewsPost200Response struct {
 	Data                 ListViewWithDefinition `json:"data"`
 	AdditionalProperties map[string]interface{}

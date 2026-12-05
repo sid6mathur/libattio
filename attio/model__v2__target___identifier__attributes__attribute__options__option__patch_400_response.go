@@ -19,7 +19,7 @@ import (
 // checks if the V2TargetIdentifierAttributesAttributeOptionsOptionPatch400Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2TargetIdentifierAttributesAttributeOptionsOptionPatch400Response{}
 
-// V2TargetIdentifierAttributesAttributeOptionsOptionPatch400Response Bad Request
+// V2TargetIdentifierAttributesAttributeOptionsOptionPatch400Response struct for V2TargetIdentifierAttributesAttributeOptionsOptionPatch400Response
 type V2TargetIdentifierAttributesAttributeOptionsOptionPatch400Response struct {
 	StatusCode           float32 `json:"status_code"`
 	Type                 string  `json:"type"`

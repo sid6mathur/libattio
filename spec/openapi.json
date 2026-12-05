@@ -1687,6 +1687,7 @@
                   "KRW",
                   "MYR",
                   "MXN",
+                  "MAD",
                   "NTD",
                   "NZD",
                   "NGN",
@@ -3154,6 +3155,7 @@
                       "KRW",
                       "MYR",
                       "MXN",
+                      "MAD",
                       "NTD",
                       "NZD",
                       "NGN",
@@ -5756,8 +5758,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -5833,8 +5834,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -5874,8 +5874,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -5915,8 +5914,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -5956,8 +5954,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -6005,8 +6002,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -6046,8 +6042,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -6130,8 +6125,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -6171,8 +6165,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -6212,8 +6205,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -6253,8 +6245,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -6294,8 +6285,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -6335,8 +6325,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "properties": {},
-                  "description": "Success"
+                  "properties": {}
                 }
               }
             }
@@ -6376,8 +6365,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -6417,8 +6405,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -6458,8 +6445,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -6559,8 +6545,7 @@
                   "required": [
                     "data",
                     "pagination"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -6600,8 +6585,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -6756,8 +6740,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -6814,8 +6797,7 @@
                     "code",
                     "message",
                     "path"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -6855,8 +6837,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -6896,8 +6877,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -6962,8 +6942,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -7003,8 +6982,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -7067,8 +7045,7 @@
                     "view_part",
                     "reason",
                     "stored_id"
-                  ],
-                  "description": "Unprocessable Entity"
+                  ]
                 }
               }
             }
@@ -7124,8 +7101,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "properties": {},
-                  "description": "Success"
+                  "properties": {}
                 }
               }
             }
@@ -7165,8 +7141,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -7206,8 +7181,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -7366,8 +7340,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -7424,8 +7397,7 @@
                     "code",
                     "message",
                     "path"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -7465,8 +7437,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -7506,8 +7477,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -7591,8 +7561,7 @@
                   "required": [
                     "data",
                     "pagination"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -7685,8 +7654,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -7736,8 +7704,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -7777,8 +7744,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -7831,8 +7797,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -7872,8 +7837,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -7962,8 +7926,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -8003,8 +7966,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -8044,8 +8006,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -8085,8 +8046,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -8126,8 +8086,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -8172,8 +8131,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "properties": {},
-                  "description": "Success"
+                  "properties": {}
                 }
               }
             }
@@ -8213,8 +8171,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -8254,8 +8211,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -8295,8 +8251,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -8390,8 +8345,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -8652,6 +8606,7 @@
                                   "KRW",
                                   "MYR",
                                   "MXN",
+                                  "MAD",
                                   "NTD",
                                   "NZD",
                                   "NGN",
@@ -8751,8 +8706,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -8792,8 +8746,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -8833,8 +8786,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -8874,8 +8826,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -8915,8 +8866,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -8987,8 +8937,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -9028,8 +8977,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -9237,6 +9185,7 @@
                                   "KRW",
                                   "MYR",
                                   "MXN",
+                                  "MAD",
                                   "NTD",
                                   "NZD",
                                   "NGN",
@@ -9332,8 +9281,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -9373,8 +9321,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -9414,8 +9361,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -9455,8 +9401,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -9540,8 +9485,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -9581,8 +9525,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -9680,8 +9623,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -9721,8 +9663,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -9762,8 +9703,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -9803,8 +9743,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -9844,8 +9783,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -9957,8 +9895,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -9998,8 +9935,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -10039,8 +9975,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -10080,8 +10015,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -10121,8 +10055,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -10206,8 +10139,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -10247,8 +10179,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -10360,8 +10291,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -10401,8 +10331,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -10442,8 +10371,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -10483,8 +10411,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -10524,8 +10451,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -10651,8 +10577,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -10692,8 +10617,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -10733,8 +10657,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -10774,8 +10697,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -10815,8 +10737,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -11291,6 +11212,7 @@
                                           "KRW",
                                           "MYR",
                                           "MXN",
+                                          "MAD",
                                           "NTD",
                                           "NZD",
                                           "NGN",
@@ -12971,8 +12893,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -13012,8 +12933,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -13053,8 +12973,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -13456,6 +13375,7 @@
                                         "KRW",
                                         "MYR",
                                         "MXN",
+                                        "MAD",
                                         "NTD",
                                         "NZD",
                                         "NGN",
@@ -15135,8 +15055,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -15210,8 +15129,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -15251,8 +15169,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -15292,8 +15209,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -15349,8 +15265,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -15761,6 +15676,7 @@
                                         "KRW",
                                         "MYR",
                                         "MXN",
+                                        "MAD",
                                         "NTD",
                                         "NZD",
                                         "NGN",
@@ -17440,8 +17356,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -17521,8 +17436,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -17562,8 +17476,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -17603,8 +17516,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -17660,8 +17572,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -17993,6 +17904,7 @@
                                         "KRW",
                                         "MYR",
                                         "MXN",
+                                        "MAD",
                                         "NTD",
                                         "NZD",
                                         "NGN",
@@ -19672,8 +19584,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -19723,8 +19634,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -20135,6 +20045,7 @@
                                         "KRW",
                                         "MYR",
                                         "MXN",
+                                        "MAD",
                                         "NTD",
                                         "NZD",
                                         "NGN",
@@ -21814,8 +21725,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -21901,8 +21811,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -21942,8 +21851,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -21983,8 +21891,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -22040,8 +21947,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -22452,6 +22358,7 @@
                                         "KRW",
                                         "MYR",
                                         "MXN",
+                                        "MAD",
                                         "NTD",
                                         "NZD",
                                         "NGN",
@@ -24131,8 +24038,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -24218,8 +24124,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -24259,8 +24164,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -24300,8 +24204,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -24357,8 +24260,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -24409,8 +24311,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "properties": {},
-                  "description": "Success"
+                  "properties": {}
                 }
               }
             }
@@ -24450,8 +24351,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -24491,8 +24391,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -24594,8 +24493,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -24624,8 +24522,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Accepted. The merge has been committed but is still being applied, so the merged record is not yet readable."
+                  ]
                 }
               }
             }
@@ -24665,8 +24562,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -24706,8 +24602,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -24757,8 +24652,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -25087,6 +24981,7 @@
                                   "KRW",
                                   "MYR",
                                   "MXN",
+                                  "MAD",
                                   "NTD",
                                   "NZD",
                                   "NGN",
@@ -26756,8 +26651,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -26797,8 +26691,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -26838,8 +26731,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -27237,6 +27129,7 @@
                                   "KRW",
                                   "MYR",
                                   "MXN",
+                                  "MAD",
                                   "NTD",
                                   "NZD",
                                   "NGN",
@@ -28906,8 +28799,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -28956,8 +28848,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -28997,8 +28888,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -29039,8 +28929,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -29154,8 +29043,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -29510,8 +29398,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -29551,8 +29438,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -30007,6 +29893,7 @@
                                           "KRW",
                                           "MYR",
                                           "MXN",
+                                          "MAD",
                                           "NTD",
                                           "NZD",
                                           "NGN",
@@ -31686,8 +31573,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -31727,8 +31613,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -31768,8 +31653,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -31809,8 +31693,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -32207,6 +32090,7 @@
                                         "KRW",
                                         "MYR",
                                         "MXN",
+                                        "MAD",
                                         "NTD",
                                         "NZD",
                                         "NGN",
@@ -33885,8 +33769,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -33960,8 +33843,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -34001,8 +33883,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -34042,8 +33923,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -34099,8 +33979,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -34506,6 +34385,7 @@
                                         "KRW",
                                         "MYR",
                                         "MXN",
+                                        "MAD",
                                         "NTD",
                                         "NZD",
                                         "NGN",
@@ -36184,8 +36064,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -36265,8 +36144,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -36306,8 +36184,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -36347,8 +36224,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -36404,8 +36280,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -36738,6 +36613,7 @@
                                         "KRW",
                                         "MYR",
                                         "MXN",
+                                        "MAD",
                                         "NTD",
                                         "NZD",
                                         "NGN",
@@ -38416,8 +38292,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -38457,8 +38332,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -38498,8 +38372,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -38906,6 +38779,7 @@
                                         "KRW",
                                         "MYR",
                                         "MXN",
+                                        "MAD",
                                         "NTD",
                                         "NZD",
                                         "NGN",
@@ -40584,8 +40458,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -40665,8 +40538,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -40706,8 +40578,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -40747,8 +40618,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -40804,8 +40674,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -41212,6 +41081,7 @@
                                         "KRW",
                                         "MYR",
                                         "MXN",
+                                        "MAD",
                                         "NTD",
                                         "NZD",
                                         "NGN",
@@ -42890,8 +42760,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -42971,8 +42840,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -43012,8 +42880,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -43053,8 +42920,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -43110,8 +42976,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -43169,8 +43034,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "properties": {},
-                  "description": "Success"
+                  "properties": {}
                 }
               }
             }
@@ -43210,8 +43074,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -43251,8 +43114,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -43263,7 +43125,7 @@
     "/v2/sql": {
       "post": {
         "summary": "Query SQL",
-        "description": "Query records and lists with SQL. Your workspace must be on the Enterprise plan in order to access this endpoint.\n\nTo query records, you will need the `object_configuration:read` and `record_permission:read` scopes.\n\nTo query list entries, you will need the `list_configuration:read` and `list_entry:read` scopes.\n\nTo query activities, you will need the `activity_configuration:read` and `activity_record:read` scopes.\n\nTo query workspace members, you will need the `user_management:read` scope.\n\nThis endpoint is rate limited to 2 requests per second.\n\nThis endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.\n\nSupported token levels: `workspace`, `user`.",
+        "description": "Query records and lists with SQL. Your workspace must be on the Ultra plan in order to access this endpoint.\n\nTo query records, you will need the `object_configuration:read` and `record_permission:read` scopes.\n\nTo query list entries, you will need the `list_configuration:read` and `list_entry:read` scopes.\n\nTo query activities, you will need the `activity_configuration:read` and `activity_record:read` scopes.\n\nTo query workspace members, you will need the `user_management:read` scope.\n\nThis endpoint is rate limited to 2 requests per second.\n\nThis endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.\n\nSupported token levels: `workspace`, `user`.",
         "tags": [
           "SQL"
         ],
@@ -43625,8 +43487,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -43666,8 +43527,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -43706,8 +43566,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -43825,8 +43684,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -43866,8 +43724,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -43907,8 +43764,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -43948,8 +43804,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -43989,8 +43844,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -44038,8 +43892,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -44079,8 +43932,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -44198,8 +44050,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -44239,8 +44090,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -44280,8 +44130,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -44381,8 +44230,7 @@
                   "required": [
                     "data",
                     "pagination"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -44422,8 +44270,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -44578,8 +44425,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -44636,8 +44482,7 @@
                     "code",
                     "message",
                     "path"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -44677,8 +44522,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -44718,8 +44562,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -44784,8 +44627,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -44825,8 +44667,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -44889,8 +44730,7 @@
                     "view_part",
                     "reason",
                     "stored_id"
-                  ],
-                  "description": "Unprocessable Entity"
+                  ]
                 }
               }
             }
@@ -44946,8 +44786,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "properties": {},
-                  "description": "Success"
+                  "properties": {}
                 }
               }
             }
@@ -44987,8 +44826,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -45028,8 +44866,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -45188,8 +45025,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -45246,8 +45082,7 @@
                     "code",
                     "message",
                     "path"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -45287,8 +45122,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -45328,8 +45162,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -45809,6 +45642,7 @@
                                           "KRW",
                                           "MYR",
                                           "MXN",
+                                          "MAD",
                                           "NTD",
                                           "NZD",
                                           "NGN",
@@ -47540,8 +47374,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -47581,8 +47414,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -47958,6 +47790,7 @@
                                         "KRW",
                                         "MYR",
                                         "MXN",
+                                        "MAD",
                                         "NTD",
                                         "NZD",
                                         "NGN",
@@ -49688,8 +49521,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -49739,8 +49571,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -49780,8 +49611,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -49821,8 +49651,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -50196,6 +50025,7 @@
                                         "KRW",
                                         "MYR",
                                         "MXN",
+                                        "MAD",
                                         "NTD",
                                         "NZD",
                                         "NGN",
@@ -51926,8 +51756,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -51983,8 +51812,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -52024,8 +51852,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -52065,8 +51892,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -52403,6 +52229,7 @@
                                         "KRW",
                                         "MYR",
                                         "MXN",
+                                        "MAD",
                                         "NTD",
                                         "NZD",
                                         "NGN",
@@ -54133,8 +53960,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -54174,8 +54000,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -54547,6 +54372,7 @@
                                         "KRW",
                                         "MYR",
                                         "MXN",
+                                        "MAD",
                                         "NTD",
                                         "NZD",
                                         "NGN",
@@ -56277,8 +56103,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -56334,8 +56159,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -56375,8 +56199,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -56416,8 +56239,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -56789,6 +56611,7 @@
                                         "KRW",
                                         "MYR",
                                         "MXN",
+                                        "MAD",
                                         "NTD",
                                         "NZD",
                                         "NGN",
@@ -58519,8 +58342,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -58576,8 +58398,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -58617,8 +58438,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -58658,8 +58478,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -58710,8 +58529,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "properties": {},
-                  "description": "Success"
+                  "properties": {}
                 }
               }
             }
@@ -58751,8 +58569,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -58792,8 +58609,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -59122,6 +58938,7 @@
                                   "KRW",
                                   "MYR",
                                   "MXN",
+                                  "MAD",
                                   "NTD",
                                   "NZD",
                                   "NGN",
@@ -60791,8 +60608,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -60832,8 +60648,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -61231,6 +61046,7 @@
                                   "KRW",
                                   "MYR",
                                   "MXN",
+                                  "MAD",
                                   "NTD",
                                   "NZD",
                                   "NGN",
@@ -62900,8 +62716,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -62949,8 +62764,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -62990,8 +62804,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -63032,8 +62845,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -63072,8 +62884,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -63122,8 +62933,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -63163,8 +62973,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -63248,8 +63057,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -63289,8 +63097,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -63397,8 +63204,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -63438,8 +63244,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -63478,8 +63283,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Content Too Large"
+                  ]
                 }
               }
             }
@@ -63530,8 +63334,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -63571,8 +63374,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -63661,8 +63463,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -63702,8 +63503,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -63742,8 +63542,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Content Too Large"
+                  ]
                 }
               }
             }
@@ -63783,8 +63582,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "properties": {},
-                  "description": "Success"
+                  "properties": {}
                 }
               }
             }
@@ -63824,8 +63622,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -63952,8 +63749,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -64476,8 +64272,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -64527,8 +64322,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -64568,8 +64362,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -64621,8 +64414,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -64662,8 +64454,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -65179,8 +64970,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -65230,8 +65020,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -65271,8 +65060,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -65312,8 +65100,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "properties": {},
-                  "description": "Success"
+                  "properties": {}
                 }
               }
             }
@@ -65353,8 +65140,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -65457,8 +65243,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -65556,8 +65341,7 @@
                   "required": [
                     "data",
                     "pagination"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -65597,8 +65381,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -65857,8 +65640,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -65898,8 +65680,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -65948,8 +65729,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -65989,8 +65769,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -66030,8 +65809,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "properties": {},
-                  "description": "Success"
+                  "properties": {}
                 }
               }
             }
@@ -66071,8 +65849,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -66112,8 +65889,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -66273,8 +66049,7 @@
                   "required": [
                     "data",
                     "pagination"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -66371,8 +66146,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -66412,8 +66186,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -66533,8 +66306,7 @@
                   "required": [
                     "data",
                     "pagination"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -66574,8 +66346,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -66615,8 +66386,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -66773,8 +66543,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -66814,8 +66583,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -66865,8 +66633,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -66906,8 +66673,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -66953,8 +66719,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "properties": {},
-                  "description": "Success"
+                  "properties": {}
                 }
               }
             }
@@ -66994,8 +66759,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -67035,8 +66799,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -67076,8 +66839,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -67239,8 +67001,7 @@
                   "required": [
                     "data",
                     "pagination"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -67490,8 +67251,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -67531,8 +67291,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -67587,8 +67346,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -67628,8 +67386,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -67730,8 +67487,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -67781,8 +67537,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -67822,8 +67577,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -67924,8 +67678,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -67975,8 +67728,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -68016,8 +67768,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -68062,8 +67813,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "properties": {},
-                  "description": "Success"
+                  "properties": {}
                 }
               }
             }
@@ -68103,8 +67853,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -68144,8 +67893,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -68323,8 +68071,7 @@
                   "required": [
                     "data",
                     "pagination"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -68542,8 +68289,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -68583,8 +68329,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -68633,8 +68378,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -68674,8 +68418,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -68924,8 +68667,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -68965,8 +68707,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -69023,8 +68764,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "properties": {},
-                  "description": "Success"
+                  "properties": {}
                 }
               }
             }
@@ -69064,8 +68804,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Call recording not found"
+                  ]
                 }
               }
             }
@@ -69338,8 +69077,7 @@
                   "required": [
                     "data",
                     "pagination"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -69492,8 +69230,7 @@
                   "required": [
                     "data",
                     "pagination"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -69721,8 +69458,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -69806,8 +69542,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Created"
+                  ]
                 }
               }
             }
@@ -69856,8 +69591,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Forbidden"
+                  ]
                 }
               }
             }
@@ -69944,8 +69678,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -69985,8 +69718,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -70033,8 +69765,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "properties": {},
-                  "description": "Success"
+                  "properties": {}
                 }
               }
             }
@@ -70074,8 +69805,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -70122,8 +69852,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "properties": {},
-                  "description": "Redirect"
+                  "properties": {}
                 }
               }
             }
@@ -70425,8 +70154,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -70927,8 +70655,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -70968,8 +70695,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Bad Request"
+                  ]
                 }
               }
             }
@@ -71009,8 +70735,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -71300,8 +71025,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -71341,8 +71065,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -71846,8 +71569,7 @@
                   },
                   "required": [
                     "data"
-                  ],
-                  "description": "Success"
+                  ]
                 }
               }
             }
@@ -71887,8 +71609,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }
@@ -71928,8 +71649,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Conflict"
+                  ]
                 }
               }
             }
@@ -71969,8 +71689,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "properties": {},
-                  "description": "Success"
+                  "properties": {}
                 }
               }
             }
@@ -72010,8 +71729,7 @@
                     "type",
                     "code",
                     "message"
-                  ],
-                  "description": "Not Found"
+                  ]
                 }
               }
             }

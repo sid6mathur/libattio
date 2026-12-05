@@ -19,7 +19,7 @@ import (
 // checks if the V2CommentsPost400Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2CommentsPost400Response{}
 
-// V2CommentsPost400Response Bad Request
+// V2CommentsPost400Response struct for V2CommentsPost400Response
 type V2CommentsPost400Response struct {
 	StatusCode           float32 `json:"statusCode"`
 	Type                 string  `json:"type"`

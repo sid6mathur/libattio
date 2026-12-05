@@ -19,7 +19,7 @@ import (
 // checks if the V2ThreadsThreadIdGet404Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2ThreadsThreadIdGet404Response{}
 
-// V2ThreadsThreadIdGet404Response Not Found
+// V2ThreadsThreadIdGet404Response struct for V2ThreadsThreadIdGet404Response
 type V2ThreadsThreadIdGet404Response struct {
 	StatusCode           float32 `json:"status_code"`
 	Type                 string  `json:"type"`

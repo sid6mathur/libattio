@@ -19,7 +19,7 @@ import (
 // checks if the V2ListsListEntriesPut400Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2ListsListEntriesPut400Response{}
 
-// V2ListsListEntriesPut400Response Bad Request
+// V2ListsListEntriesPut400Response struct for V2ListsListEntriesPut400Response
 type V2ListsListEntriesPut400Response struct {
 	StatusCode           float32 `json:"status_code"`
 	Type                 string  `json:"type"`

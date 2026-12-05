@@ -19,7 +19,7 @@ import (
 // checks if the V2WorkspaceBlocklistAddressesGet400Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2WorkspaceBlocklistAddressesGet400Response{}
 
-// V2WorkspaceBlocklistAddressesGet400Response Bad Request
+// V2WorkspaceBlocklistAddressesGet400Response struct for V2WorkspaceBlocklistAddressesGet400Response
 type V2WorkspaceBlocklistAddressesGet400Response struct {
 	StatusCode           float32 `json:"status_code"`
 	Type                 string  `json:"type"`

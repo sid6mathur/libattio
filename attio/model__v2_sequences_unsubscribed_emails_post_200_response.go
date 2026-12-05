@@ -19,7 +19,7 @@ import (
 // checks if the V2SequencesUnsubscribedEmailsPost200Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2SequencesUnsubscribedEmailsPost200Response{}
 
-// V2SequencesUnsubscribedEmailsPost200Response Success
+// V2SequencesUnsubscribedEmailsPost200Response struct for V2SequencesUnsubscribedEmailsPost200Response
 type V2SequencesUnsubscribedEmailsPost200Response struct {
 	Data                 []V2SequencesUnsubscribedEmailsPost200ResponseDataInner `json:"data"`
 	AdditionalProperties map[string]interface{}

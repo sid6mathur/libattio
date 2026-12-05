@@ -20,7 +20,7 @@ import (
 // checks if the V2FilesUploadPost201Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2FilesUploadPost201Response{}
 
-// V2FilesUploadPost201Response Created
+// V2FilesUploadPost201Response struct for V2FilesUploadPost201Response
 type V2FilesUploadPost201Response struct {
 	Data                 *os.File `json:"data"`
 	AdditionalProperties map[string]interface{}

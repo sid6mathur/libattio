@@ -19,7 +19,7 @@ import (
 // checks if the V2ThreadsThreadIdGet200Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2ThreadsThreadIdGet200Response{}
 
-// V2ThreadsThreadIdGet200Response Success
+// V2ThreadsThreadIdGet200Response struct for V2ThreadsThreadIdGet200Response
 type V2ThreadsThreadIdGet200Response struct {
 	Data                 Thread                                       `json:"data"`
 	Pagination           V2ObjectsObjectViewsGet200ResponsePagination `json:"pagination"`

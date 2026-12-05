@@ -19,7 +19,7 @@ import (
 // checks if the V2ActivitiesActivityGet404Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2ActivitiesActivityGet404Response{}
 
-// V2ActivitiesActivityGet404Response Not Found
+// V2ActivitiesActivityGet404Response struct for V2ActivitiesActivityGet404Response
 type V2ActivitiesActivityGet404Response struct {
 	StatusCode           float32 `json:"status_code"`
 	Type                 string  `json:"type"`

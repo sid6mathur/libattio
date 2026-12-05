@@ -19,7 +19,7 @@ import (
 // checks if the V2ActivitiesActivityDelete403Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2ActivitiesActivityDelete403Response{}
 
-// V2ActivitiesActivityDelete403Response Forbidden
+// V2ActivitiesActivityDelete403Response struct for V2ActivitiesActivityDelete403Response
 type V2ActivitiesActivityDelete403Response struct {
 	StatusCode           float32 `json:"status_code"`
 	Type                 string  `json:"type"`

@@ -24,7 +24,7 @@ type SQLAPI interface {
 	/*
 			V2SqlPost Query SQL
 
-			Query records and lists with SQL. Your workspace must be on the Enterprise plan in order to access this endpoint.
+			Query records and lists with SQL. Your workspace must be on the Ultra plan in order to access this endpoint.
 
 		To query records, you will need the `object_configuration:read` and `record_permission:read` scopes.
 
@@ -71,7 +71,7 @@ func (r ApiV2SqlPostRequest) Execute() (*V2SqlPost200Response, *http.Response, e
 /*
 V2SqlPost Query SQL
 
-Query records and lists with SQL. Your workspace must be on the Enterprise plan in order to access this endpoint.
+Query records and lists with SQL. Your workspace must be on the Ultra plan in order to access this endpoint.
 
 To query records, you will need the `object_configuration:read` and `record_permission:read` scopes.
 

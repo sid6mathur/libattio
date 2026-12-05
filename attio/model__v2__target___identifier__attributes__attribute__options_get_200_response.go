@@ -19,7 +19,7 @@ import (
 // checks if the V2TargetIdentifierAttributesAttributeOptionsGet200Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2TargetIdentifierAttributesAttributeOptionsGet200Response{}
 
-// V2TargetIdentifierAttributesAttributeOptionsGet200Response Success
+// V2TargetIdentifierAttributesAttributeOptionsGet200Response struct for V2TargetIdentifierAttributesAttributeOptionsGet200Response
 type V2TargetIdentifierAttributesAttributeOptionsGet200Response struct {
 	Data                 []SelectOption `json:"data"`
 	AdditionalProperties map[string]interface{}

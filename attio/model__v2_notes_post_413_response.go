@@ -19,7 +19,7 @@ import (
 // checks if the V2NotesPost413Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2NotesPost413Response{}
 
-// V2NotesPost413Response Content Too Large
+// V2NotesPost413Response struct for V2NotesPost413Response
 type V2NotesPost413Response struct {
 	StatusCode           float32 `json:"status_code"`
 	Type                 string  `json:"type"`

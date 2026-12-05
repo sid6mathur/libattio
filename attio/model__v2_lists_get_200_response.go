@@ -19,7 +19,7 @@ import (
 // checks if the V2ListsGet200Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2ListsGet200Response{}
 
-// V2ListsGet200Response Success
+// V2ListsGet200Response struct for V2ListsGet200Response
 type V2ListsGet200Response struct {
 	Data                 []List `json:"data"`
 	AdditionalProperties map[string]interface{}

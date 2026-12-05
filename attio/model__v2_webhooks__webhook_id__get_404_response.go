@@ -19,7 +19,7 @@ import (
 // checks if the V2WebhooksWebhookIdGet404Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2WebhooksWebhookIdGet404Response{}
 
-// V2WebhooksWebhookIdGet404Response Not Found
+// V2WebhooksWebhookIdGet404Response struct for V2WebhooksWebhookIdGet404Response
 type V2WebhooksWebhookIdGet404Response struct {
 	StatusCode           float32 `json:"status_code"`
 	Type                 string  `json:"type"`

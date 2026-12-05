@@ -19,7 +19,7 @@ import (
 // checks if the V2WorkspaceBlocklistAddressesGet200Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2WorkspaceBlocklistAddressesGet200Response{}
 
-// V2WorkspaceBlocklistAddressesGet200Response Success
+// V2WorkspaceBlocklistAddressesGet200Response struct for V2WorkspaceBlocklistAddressesGet200Response
 type V2WorkspaceBlocklistAddressesGet200Response struct {
 	Data                 []V2WorkspaceBlocklistAddressesGet200ResponseDataInner `json:"data"`
 	Pagination           V2ObjectsObjectViewsGet200ResponsePagination           `json:"pagination"`

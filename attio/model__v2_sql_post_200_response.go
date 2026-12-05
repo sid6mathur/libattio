@@ -19,7 +19,7 @@ import (
 // checks if the V2SqlPost200Response type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &V2SqlPost200Response{}
 
-// V2SqlPost200Response Success
+// V2SqlPost200Response struct for V2SqlPost200Response
 type V2SqlPost200Response struct {
 	Data                 V2SqlPost200ResponseData `json:"data"`
 	AdditionalProperties map[string]interface{}
