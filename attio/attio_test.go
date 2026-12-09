@@ -22,6 +22,7 @@ func TestNewClientAuthenticatesAndToleratesNewResponseFields(t *testing.T) {
 			"created_at": "2026-11-23T00:00:00Z",
 			"web_url": "https://app.attio.com/x/person/r1",
 			"values": {},
+			"upsert_result": "created",
 			"another_field_added_later": {"nested": true}
 		}}`))
 	}))
