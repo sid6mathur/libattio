@@ -109,8 +109,8 @@ type EntriesAPI interface {
 	V2ListsListEntriesEntryIdGet(ctx context.Context, list string, entryId string) ApiV2ListsListEntriesEntryIdGetRequest
 
 	// V2ListsListEntriesEntryIdGetExecute executes the request
-	//  @return V2ListsListEntriesPut200Response
-	V2ListsListEntriesEntryIdGetExecute(r ApiV2ListsListEntriesEntryIdGetRequest) (*V2ListsListEntriesPut200Response, *http.Response, error)
+	//  @return V2ListsListEntriesPost200Response
+	V2ListsListEntriesEntryIdGetExecute(r ApiV2ListsListEntriesEntryIdGetRequest) (*V2ListsListEntriesPost200Response, *http.Response, error)
 
 	/*
 			V2ListsListEntriesEntryIdPatch Update a list entry (append multiselect values)
@@ -129,8 +129,8 @@ type EntriesAPI interface {
 	V2ListsListEntriesEntryIdPatch(ctx context.Context, list string, entryId string) ApiV2ListsListEntriesEntryIdPatchRequest
 
 	// V2ListsListEntriesEntryIdPatchExecute executes the request
-	//  @return V2ListsListEntriesPut200Response
-	V2ListsListEntriesEntryIdPatchExecute(r ApiV2ListsListEntriesEntryIdPatchRequest) (*V2ListsListEntriesPut200Response, *http.Response, error)
+	//  @return V2ListsListEntriesPost200Response
+	V2ListsListEntriesEntryIdPatchExecute(r ApiV2ListsListEntriesEntryIdPatchRequest) (*V2ListsListEntriesPost200Response, *http.Response, error)
 
 	/*
 			V2ListsListEntriesEntryIdPut Update a list entry (overwrite multiselect values)
@@ -149,8 +149,8 @@ type EntriesAPI interface {
 	V2ListsListEntriesEntryIdPut(ctx context.Context, list string, entryId string) ApiV2ListsListEntriesEntryIdPutRequest
 
 	// V2ListsListEntriesEntryIdPutExecute executes the request
-	//  @return V2ListsListEntriesPut200Response
-	V2ListsListEntriesEntryIdPutExecute(r ApiV2ListsListEntriesEntryIdPutRequest) (*V2ListsListEntriesPut200Response, *http.Response, error)
+	//  @return V2ListsListEntriesPost200Response
+	V2ListsListEntriesEntryIdPutExecute(r ApiV2ListsListEntriesEntryIdPutRequest) (*V2ListsListEntriesPost200Response, *http.Response, error)
 
 	/*
 			V2ListsListEntriesPost Create an entry (add record to list)
@@ -168,13 +168,13 @@ type EntriesAPI interface {
 	V2ListsListEntriesPost(ctx context.Context, list string) ApiV2ListsListEntriesPostRequest
 
 	// V2ListsListEntriesPostExecute executes the request
-	//  @return V2ListsListEntriesPut200Response
-	V2ListsListEntriesPostExecute(r ApiV2ListsListEntriesPostRequest) (*V2ListsListEntriesPut200Response, *http.Response, error)
+	//  @return V2ListsListEntriesPost200Response
+	V2ListsListEntriesPostExecute(r ApiV2ListsListEntriesPostRequest) (*V2ListsListEntriesPost200Response, *http.Response, error)
 
 	/*
 			V2ListsListEntriesPut Upsert a list entry by parent
 
-			Use this endpoint to create or update a list entry for a given parent record. If an entry with the specified parent record is found, that entry will be updated. If no such entry is found, a new entry will be created instead. If there are multiple entries with the same parent record, this endpoint with return the "MULTIPLE_MATCH_RESULTS" error. When writing to multi-select attributes, all values will be either created or deleted as necessary to match the list of values supplied in the request body.
+			Use this endpoint to create or update a list entry for a given parent record. If an entry with the specified parent record is found, that entry will be updated. If no such entry is found, a new entry will be created instead. If there are multiple entries with the same parent record, this endpoint with return the "MULTIPLE_MATCH_RESULTS" error.
 
 		Required scopes: `list_entry:read-write`, `list_configuration:read`.
 
@@ -677,7 +677,7 @@ type ApiV2ListsListEntriesEntryIdGetRequest struct {
 	entryId    string
 }
 
-func (r ApiV2ListsListEntriesEntryIdGetRequest) Execute() (*V2ListsListEntriesPut200Response, *http.Response, error) {
+func (r ApiV2ListsListEntriesEntryIdGetRequest) Execute() (*V2ListsListEntriesPost200Response, *http.Response, error) {
 	return r.ApiService.V2ListsListEntriesEntryIdGetExecute(r)
 }
 
@@ -706,13 +706,13 @@ func (a *EntriesAPIService) V2ListsListEntriesEntryIdGet(ctx context.Context, li
 
 // Execute executes the request
 //
-//	@return V2ListsListEntriesPut200Response
-func (a *EntriesAPIService) V2ListsListEntriesEntryIdGetExecute(r ApiV2ListsListEntriesEntryIdGetRequest) (*V2ListsListEntriesPut200Response, *http.Response, error) {
+//	@return V2ListsListEntriesPost200Response
+func (a *EntriesAPIService) V2ListsListEntriesEntryIdGetExecute(r ApiV2ListsListEntriesEntryIdGetRequest) (*V2ListsListEntriesPost200Response, *http.Response, error) {
 	var (
 		localVarHTTPMethod  = http.MethodGet
 		localVarPostBody    interface{}
 		formFiles           []formFile
-		localVarReturnValue *V2ListsListEntriesPut200Response
+		localVarReturnValue *V2ListsListEntriesPost200Response
 	)
 
 	localBasePath, err := a.client.cfg.ServerURLWithContext(r.ctx, "EntriesAPIService.V2ListsListEntriesEntryIdGet")
@@ -805,7 +805,7 @@ func (r ApiV2ListsListEntriesEntryIdPatchRequest) V2ListsListEntriesEntryIdPatch
 	return r
 }
 
-func (r ApiV2ListsListEntriesEntryIdPatchRequest) Execute() (*V2ListsListEntriesPut200Response, *http.Response, error) {
+func (r ApiV2ListsListEntriesEntryIdPatchRequest) Execute() (*V2ListsListEntriesPost200Response, *http.Response, error) {
 	return r.ApiService.V2ListsListEntriesEntryIdPatchExecute(r)
 }
 
@@ -834,13 +834,13 @@ func (a *EntriesAPIService) V2ListsListEntriesEntryIdPatch(ctx context.Context, 
 
 // Execute executes the request
 //
-//	@return V2ListsListEntriesPut200Response
-func (a *EntriesAPIService) V2ListsListEntriesEntryIdPatchExecute(r ApiV2ListsListEntriesEntryIdPatchRequest) (*V2ListsListEntriesPut200Response, *http.Response, error) {
+//	@return V2ListsListEntriesPost200Response
+func (a *EntriesAPIService) V2ListsListEntriesEntryIdPatchExecute(r ApiV2ListsListEntriesEntryIdPatchRequest) (*V2ListsListEntriesPost200Response, *http.Response, error) {
 	var (
 		localVarHTTPMethod  = http.MethodPatch
 		localVarPostBody    interface{}
 		formFiles           []formFile
-		localVarReturnValue *V2ListsListEntriesPut200Response
+		localVarReturnValue *V2ListsListEntriesPost200Response
 	)
 
 	localBasePath, err := a.client.cfg.ServerURLWithContext(r.ctx, "EntriesAPIService.V2ListsListEntriesEntryIdPatch")
@@ -960,7 +960,7 @@ func (r ApiV2ListsListEntriesEntryIdPutRequest) V2ListsListEntriesEntryIdPutRequ
 	return r
 }
 
-func (r ApiV2ListsListEntriesEntryIdPutRequest) Execute() (*V2ListsListEntriesPut200Response, *http.Response, error) {
+func (r ApiV2ListsListEntriesEntryIdPutRequest) Execute() (*V2ListsListEntriesPost200Response, *http.Response, error) {
 	return r.ApiService.V2ListsListEntriesEntryIdPutExecute(r)
 }
 
@@ -989,13 +989,13 @@ func (a *EntriesAPIService) V2ListsListEntriesEntryIdPut(ctx context.Context, li
 
 // Execute executes the request
 //
-//	@return V2ListsListEntriesPut200Response
-func (a *EntriesAPIService) V2ListsListEntriesEntryIdPutExecute(r ApiV2ListsListEntriesEntryIdPutRequest) (*V2ListsListEntriesPut200Response, *http.Response, error) {
+//	@return V2ListsListEntriesPost200Response
+func (a *EntriesAPIService) V2ListsListEntriesEntryIdPutExecute(r ApiV2ListsListEntriesEntryIdPutRequest) (*V2ListsListEntriesPost200Response, *http.Response, error) {
 	var (
 		localVarHTTPMethod  = http.MethodPut
 		localVarPostBody    interface{}
 		formFiles           []formFile
-		localVarReturnValue *V2ListsListEntriesPut200Response
+		localVarReturnValue *V2ListsListEntriesPost200Response
 	)
 
 	localBasePath, err := a.client.cfg.ServerURLWithContext(r.ctx, "EntriesAPIService.V2ListsListEntriesEntryIdPut")
@@ -1114,7 +1114,7 @@ func (r ApiV2ListsListEntriesPostRequest) V2ListsListEntriesPutRequest(v2ListsLi
 	return r
 }
 
-func (r ApiV2ListsListEntriesPostRequest) Execute() (*V2ListsListEntriesPut200Response, *http.Response, error) {
+func (r ApiV2ListsListEntriesPostRequest) Execute() (*V2ListsListEntriesPost200Response, *http.Response, error) {
 	return r.ApiService.V2ListsListEntriesPostExecute(r)
 }
 
@@ -1141,13 +1141,13 @@ func (a *EntriesAPIService) V2ListsListEntriesPost(ctx context.Context, list str
 
 // Execute executes the request
 //
-//	@return V2ListsListEntriesPut200Response
-func (a *EntriesAPIService) V2ListsListEntriesPostExecute(r ApiV2ListsListEntriesPostRequest) (*V2ListsListEntriesPut200Response, *http.Response, error) {
+//	@return V2ListsListEntriesPost200Response
+func (a *EntriesAPIService) V2ListsListEntriesPostExecute(r ApiV2ListsListEntriesPostRequest) (*V2ListsListEntriesPost200Response, *http.Response, error) {
 	var (
 		localVarHTTPMethod  = http.MethodPost
 		localVarPostBody    interface{}
 		formFiles           []formFile
-		localVarReturnValue *V2ListsListEntriesPut200Response
+		localVarReturnValue *V2ListsListEntriesPost200Response
 	)
 
 	localBasePath, err := a.client.cfg.ServerURLWithContext(r.ctx, "EntriesAPIService.V2ListsListEntriesPost")
@@ -1258,10 +1258,16 @@ type ApiV2ListsListEntriesPutRequest struct {
 	ApiService                   EntriesAPI
 	list                         string
 	v2ListsListEntriesPutRequest *V2ListsListEntriesPutRequest
+	multiselectValues            *string
 }
 
 func (r ApiV2ListsListEntriesPutRequest) V2ListsListEntriesPutRequest(v2ListsListEntriesPutRequest V2ListsListEntriesPutRequest) ApiV2ListsListEntriesPutRequest {
 	r.v2ListsListEntriesPutRequest = &v2ListsListEntriesPutRequest
+	return r
+}
+
+func (r ApiV2ListsListEntriesPutRequest) MultiselectValues(multiselectValues string) ApiV2ListsListEntriesPutRequest {
+	r.multiselectValues = &multiselectValues
 	return r
 }
 
@@ -1272,7 +1278,7 @@ func (r ApiV2ListsListEntriesPutRequest) Execute() (*V2ListsListEntriesPut200Res
 /*
 V2ListsListEntriesPut Upsert a list entry by parent
 
-Use this endpoint to create or update a list entry for a given parent record. If an entry with the specified parent record is found, that entry will be updated. If no such entry is found, a new entry will be created instead. If there are multiple entries with the same parent record, this endpoint with return the "MULTIPLE_MATCH_RESULTS" error. When writing to multi-select attributes, all values will be either created or deleted as necessary to match the list of values supplied in the request body.
+Use this endpoint to create or update a list entry for a given parent record. If an entry with the specified parent record is found, that entry will be updated. If no such entry is found, a new entry will be created instead. If there are multiple entries with the same parent record, this endpoint with return the "MULTIPLE_MATCH_RESULTS" error.
 
 Required scopes: `list_entry:read-write`, `list_configuration:read`.
 
@@ -1316,6 +1322,9 @@ func (a *EntriesAPIService) V2ListsListEntriesPutExecute(r ApiV2ListsListEntries
 		return localVarReturnValue, nil, reportError("v2ListsListEntriesPutRequest is required and must be specified")
 	}
 
+	if r.multiselectValues != nil {
+		parameterAddToHeaderOrQuery(localVarQueryParams, "multiselect_values", r.multiselectValues, "form", "")
+	}
 	// to determine the Content-Type header
 	localVarHTTPContentTypes := []string{"application/json"}
 

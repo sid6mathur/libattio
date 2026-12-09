@@ -27,7 +27,9 @@ type V2ObjectsObjectRecordsPut200ResponseData struct {
 	// A URL that links directly to the record page in the Attio web application.
 	WebUrl string `json:"web_url"`
 	// A record type with an attribute `api_slug` as the key, and an array of value objects as the values.
-	Values               map[string][]V2ObjectsObjectRecordsPut200ResponseDataValuesValueInner `json:"values"`
+	Values map[string][]V2ObjectsObjectRecordsPut200ResponseDataValuesValueInner `json:"values"`
+	// Whether the upsert created a new resource (`created`), updated an existing one (`updated`), or matched an existing one that already had the supplied values (`unchanged`).
+	UpsertResult         string `json:"upsert_result"`
 	AdditionalProperties map[string]interface{}
 }
 
@@ -37,12 +39,13 @@ type _V2ObjectsObjectRecordsPut200ResponseData V2ObjectsObjectRecordsPut200Respo
 // This constructor will assign default values to properties that have it defined,
 // and makes sure properties required by API are set, but the set of arguments
 // will change when the set of required properties is changed
-func NewV2ObjectsObjectRecordsPut200ResponseData(id V2ObjectsObjectRecordsQueryPost200ResponseDataInnerId, createdAt string, webUrl string, values map[string][]V2ObjectsObjectRecordsPut200ResponseDataValuesValueInner) *V2ObjectsObjectRecordsPut200ResponseData {
+func NewV2ObjectsObjectRecordsPut200ResponseData(id V2ObjectsObjectRecordsQueryPost200ResponseDataInnerId, createdAt string, webUrl string, values map[string][]V2ObjectsObjectRecordsPut200ResponseDataValuesValueInner, upsertResult string) *V2ObjectsObjectRecordsPut200ResponseData {
 	this := V2ObjectsObjectRecordsPut200ResponseData{}
 	this.Id = id
 	this.CreatedAt = createdAt
 	this.WebUrl = webUrl
 	this.Values = values
+	this.UpsertResult = upsertResult
 	return &this
 }
 
@@ -150,6 +153,30 @@ func (o *V2ObjectsObjectRecordsPut200ResponseData) SetValues(v map[string][]V2Ob
 	o.Values = v
 }
 
+// GetUpsertResult returns the UpsertResult field value
+func (o *V2ObjectsObjectRecordsPut200ResponseData) GetUpsertResult() string {
+	if o == nil {
+		var ret string
+		return ret
+	}
+
+	return o.UpsertResult
+}
+
+// GetUpsertResultOk returns a tuple with the UpsertResult field value
+// and a boolean to check if the value has been set.
+func (o *V2ObjectsObjectRecordsPut200ResponseData) GetUpsertResultOk() (*string, bool) {
+	if o == nil {
+		return nil, false
+	}
+	return &o.UpsertResult, true
+}
+
+// SetUpsertResult sets field value
+func (o *V2ObjectsObjectRecordsPut200ResponseData) SetUpsertResult(v string) {
+	o.UpsertResult = v
+}
+
 func (o V2ObjectsObjectRecordsPut200ResponseData) MarshalJSON() ([]byte, error) {
 	toSerialize, err := o.ToMap()
 	if err != nil {
@@ -164,6 +191,7 @@ func (o V2ObjectsObjectRecordsPut200ResponseData) ToMap() (map[string]interface{
 	toSerialize["created_at"] = o.CreatedAt
 	toSerialize["web_url"] = o.WebUrl
 	toSerialize["values"] = o.Values
+	toSerialize["upsert_result"] = o.UpsertResult
 
 	for key, value := range o.AdditionalProperties {
 		toSerialize[key] = value
@@ -181,6 +209,7 @@ func (o *V2ObjectsObjectRecordsPut200ResponseData) UnmarshalJSON(data []byte) (e
 		"created_at",
 		"web_url",
 		"values",
+		"upsert_result",
 	}
 
 	allProperties := make(map[string]interface{})
@@ -214,6 +243,7 @@ func (o *V2ObjectsObjectRecordsPut200ResponseData) UnmarshalJSON(data []byte) (e
 		delete(additionalProperties, "created_at")
 		delete(additionalProperties, "web_url")
 		delete(additionalProperties, "values")
+		delete(additionalProperties, "upsert_result")
 		o.AdditionalProperties = additionalProperties
 	}
 

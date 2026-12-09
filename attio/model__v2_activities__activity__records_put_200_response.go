@@ -21,7 +21,7 @@ var _ MappedNullable = &V2ActivitiesActivityRecordsPut200Response{}
 
 // V2ActivitiesActivityRecordsPut200Response struct for V2ActivitiesActivityRecordsPut200Response
 type V2ActivitiesActivityRecordsPut200Response struct {
-	Data                 V2ActivitiesActivityRecordsQueryPost200ResponseDataInner `json:"data"`
+	Data                 V2ActivitiesActivityRecordsPut200ResponseData `json:"data"`
 	AdditionalProperties map[string]interface{}
 }
 
@@ -31,7 +31,7 @@ type _V2ActivitiesActivityRecordsPut200Response V2ActivitiesActivityRecordsPut20
 // This constructor will assign default values to properties that have it defined,
 // and makes sure properties required by API are set, but the set of arguments
 // will change when the set of required properties is changed
-func NewV2ActivitiesActivityRecordsPut200Response(data V2ActivitiesActivityRecordsQueryPost200ResponseDataInner) *V2ActivitiesActivityRecordsPut200Response {
+func NewV2ActivitiesActivityRecordsPut200Response(data V2ActivitiesActivityRecordsPut200ResponseData) *V2ActivitiesActivityRecordsPut200Response {
 	this := V2ActivitiesActivityRecordsPut200Response{}
 	this.Data = data
 	return &this
@@ -46,9 +46,9 @@ func NewV2ActivitiesActivityRecordsPut200ResponseWithDefaults() *V2ActivitiesAct
 }
 
 // GetData returns the Data field value
-func (o *V2ActivitiesActivityRecordsPut200Response) GetData() V2ActivitiesActivityRecordsQueryPost200ResponseDataInner {
+func (o *V2ActivitiesActivityRecordsPut200Response) GetData() V2ActivitiesActivityRecordsPut200ResponseData {
 	if o == nil {
-		var ret V2ActivitiesActivityRecordsQueryPost200ResponseDataInner
+		var ret V2ActivitiesActivityRecordsPut200ResponseData
 		return ret
 	}
 
@@ -57,7 +57,7 @@ func (o *V2ActivitiesActivityRecordsPut200Response) GetData() V2ActivitiesActivi
 
 // GetDataOk returns a tuple with the Data field value
 // and a boolean to check if the value has been set.
-func (o *V2ActivitiesActivityRecordsPut200Response) GetDataOk() (*V2ActivitiesActivityRecordsQueryPost200ResponseDataInner, bool) {
+func (o *V2ActivitiesActivityRecordsPut200Response) GetDataOk() (*V2ActivitiesActivityRecordsPut200ResponseData, bool) {
 	if o == nil {
 		return nil, false
 	}
@@ -65,7 +65,7 @@ func (o *V2ActivitiesActivityRecordsPut200Response) GetDataOk() (*V2ActivitiesAc
 }
 
 // SetData sets field value
-func (o *V2ActivitiesActivityRecordsPut200Response) SetData(v V2ActivitiesActivityRecordsQueryPost200ResponseDataInner) {
+func (o *V2ActivitiesActivityRecordsPut200Response) SetData(v V2ActivitiesActivityRecordsPut200ResponseData) {
 	o.Data = v
 }
 

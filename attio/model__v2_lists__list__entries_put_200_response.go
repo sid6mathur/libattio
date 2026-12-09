@@ -21,7 +21,7 @@ var _ MappedNullable = &V2ListsListEntriesPut200Response{}
 
 // V2ListsListEntriesPut200Response struct for V2ListsListEntriesPut200Response
 type V2ListsListEntriesPut200Response struct {
-	Data                 V2ListsListEntriesQueryPost200ResponseDataInner `json:"data"`
+	Data                 V2ListsListEntriesPut200ResponseData `json:"data"`
 	AdditionalProperties map[string]interface{}
 }
 
@@ -31,7 +31,7 @@ type _V2ListsListEntriesPut200Response V2ListsListEntriesPut200Response
 // This constructor will assign default values to properties that have it defined,
 // and makes sure properties required by API are set, but the set of arguments
 // will change when the set of required properties is changed
-func NewV2ListsListEntriesPut200Response(data V2ListsListEntriesQueryPost200ResponseDataInner) *V2ListsListEntriesPut200Response {
+func NewV2ListsListEntriesPut200Response(data V2ListsListEntriesPut200ResponseData) *V2ListsListEntriesPut200Response {
 	this := V2ListsListEntriesPut200Response{}
 	this.Data = data
 	return &this
@@ -46,9 +46,9 @@ func NewV2ListsListEntriesPut200ResponseWithDefaults() *V2ListsListEntriesPut200
 }
 
 // GetData returns the Data field value
-func (o *V2ListsListEntriesPut200Response) GetData() V2ListsListEntriesQueryPost200ResponseDataInner {
+func (o *V2ListsListEntriesPut200Response) GetData() V2ListsListEntriesPut200ResponseData {
 	if o == nil {
-		var ret V2ListsListEntriesQueryPost200ResponseDataInner
+		var ret V2ListsListEntriesPut200ResponseData
 		return ret
 	}
 
@@ -57,7 +57,7 @@ func (o *V2ListsListEntriesPut200Response) GetData() V2ListsListEntriesQueryPost
 
 // GetDataOk returns a tuple with the Data field value
 // and a boolean to check if the value has been set.
-func (o *V2ListsListEntriesPut200Response) GetDataOk() (*V2ListsListEntriesQueryPost200ResponseDataInner, bool) {
+func (o *V2ListsListEntriesPut200Response) GetDataOk() (*V2ListsListEntriesPut200ResponseData, bool) {
 	if o == nil {
 		return nil, false
 	}
@@ -65,7 +65,7 @@ func (o *V2ListsListEntriesPut200Response) GetDataOk() (*V2ListsListEntriesQuery
 }
 
 // SetData sets field value
-func (o *V2ListsListEntriesPut200Response) SetData(v V2ListsListEntriesQueryPost200ResponseDataInner) {
+func (o *V2ListsListEntriesPut200Response) SetData(v V2ListsListEntriesPut200ResponseData) {
 	o.Data = v
 }
 

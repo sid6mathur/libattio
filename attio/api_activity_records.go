@@ -40,15 +40,13 @@ type ActivityRecordsAPI interface {
 	V2ActivitiesActivityRecordsPost(ctx context.Context, activity string) ApiV2ActivitiesActivityRecordsPostRequest
 
 	// V2ActivitiesActivityRecordsPostExecute executes the request
-	//  @return V2ActivitiesActivityRecordsPut200Response
-	V2ActivitiesActivityRecordsPostExecute(r ApiV2ActivitiesActivityRecordsPostRequest) (*V2ActivitiesActivityRecordsPut200Response, *http.Response, error)
+	//  @return V2ActivitiesActivityRecordsPost200Response
+	V2ActivitiesActivityRecordsPostExecute(r ApiV2ActivitiesActivityRecordsPostRequest) (*V2ActivitiesActivityRecordsPost200Response, *http.Response, error)
 
 	/*
 			V2ActivitiesActivityRecordsPut Upsert an activity record
 
 			Use this endpoint to create or update an activity record. A matching attribute is used to search for existing activity records. If a record is found with the same value for the matching attribute, that record will be updated. If no record with the same value for the matching attribute is found, a new record will be created instead. If you would like to avoid matching, please use the [Create activity record endpoint](/rest-api/endpoint-reference/activity-records/create-an-activity-record).
-
-		If the matching attribute is a multiselect attribute, new values will be added and existing values will not be deleted. For any other multiselect attribute, all values will be either created or deleted as necessary to match the list of supplied values.
 
 		This endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.
 
@@ -128,8 +126,8 @@ type ActivityRecordsAPI interface {
 	V2ActivitiesActivityRecordsRecordIdGet(ctx context.Context, activity string, recordId string) ApiV2ActivitiesActivityRecordsRecordIdGetRequest
 
 	// V2ActivitiesActivityRecordsRecordIdGetExecute executes the request
-	//  @return V2ActivitiesActivityRecordsPut200Response
-	V2ActivitiesActivityRecordsRecordIdGetExecute(r ApiV2ActivitiesActivityRecordsRecordIdGetRequest) (*V2ActivitiesActivityRecordsPut200Response, *http.Response, error)
+	//  @return V2ActivitiesActivityRecordsPost200Response
+	V2ActivitiesActivityRecordsRecordIdGetExecute(r ApiV2ActivitiesActivityRecordsRecordIdGetRequest) (*V2ActivitiesActivityRecordsPost200Response, *http.Response, error)
 
 	/*
 			V2ActivitiesActivityRecordsRecordIdPatch Update an activity record (append multiselect values)
@@ -150,8 +148,8 @@ type ActivityRecordsAPI interface {
 	V2ActivitiesActivityRecordsRecordIdPatch(ctx context.Context, activity string, recordId string) ApiV2ActivitiesActivityRecordsRecordIdPatchRequest
 
 	// V2ActivitiesActivityRecordsRecordIdPatchExecute executes the request
-	//  @return V2ActivitiesActivityRecordsPut200Response
-	V2ActivitiesActivityRecordsRecordIdPatchExecute(r ApiV2ActivitiesActivityRecordsRecordIdPatchRequest) (*V2ActivitiesActivityRecordsPut200Response, *http.Response, error)
+	//  @return V2ActivitiesActivityRecordsPost200Response
+	V2ActivitiesActivityRecordsRecordIdPatchExecute(r ApiV2ActivitiesActivityRecordsRecordIdPatchRequest) (*V2ActivitiesActivityRecordsPost200Response, *http.Response, error)
 
 	/*
 			V2ActivitiesActivityRecordsRecordIdPut Update an activity record (overwrite multiselect values)
@@ -172,8 +170,8 @@ type ActivityRecordsAPI interface {
 	V2ActivitiesActivityRecordsRecordIdPut(ctx context.Context, activity string, recordId string) ApiV2ActivitiesActivityRecordsRecordIdPutRequest
 
 	// V2ActivitiesActivityRecordsRecordIdPutExecute executes the request
-	//  @return V2ActivitiesActivityRecordsPut200Response
-	V2ActivitiesActivityRecordsRecordIdPutExecute(r ApiV2ActivitiesActivityRecordsRecordIdPutRequest) (*V2ActivitiesActivityRecordsPut200Response, *http.Response, error)
+	//  @return V2ActivitiesActivityRecordsPost200Response
+	V2ActivitiesActivityRecordsRecordIdPutExecute(r ApiV2ActivitiesActivityRecordsRecordIdPutRequest) (*V2ActivitiesActivityRecordsPost200Response, *http.Response, error)
 }
 
 // ActivityRecordsAPIService ActivityRecordsAPI service
@@ -191,7 +189,7 @@ func (r ApiV2ActivitiesActivityRecordsPostRequest) V2ObjectsObjectRecordsPostReq
 	return r
 }
 
-func (r ApiV2ActivitiesActivityRecordsPostRequest) Execute() (*V2ActivitiesActivityRecordsPut200Response, *http.Response, error) {
+func (r ApiV2ActivitiesActivityRecordsPostRequest) Execute() (*V2ActivitiesActivityRecordsPost200Response, *http.Response, error) {
 	return r.ApiService.V2ActivitiesActivityRecordsPostExecute(r)
 }
 
@@ -220,13 +218,13 @@ func (a *ActivityRecordsAPIService) V2ActivitiesActivityRecordsPost(ctx context.
 
 // Execute executes the request
 //
-//	@return V2ActivitiesActivityRecordsPut200Response
-func (a *ActivityRecordsAPIService) V2ActivitiesActivityRecordsPostExecute(r ApiV2ActivitiesActivityRecordsPostRequest) (*V2ActivitiesActivityRecordsPut200Response, *http.Response, error) {
+//	@return V2ActivitiesActivityRecordsPost200Response
+func (a *ActivityRecordsAPIService) V2ActivitiesActivityRecordsPostExecute(r ApiV2ActivitiesActivityRecordsPostRequest) (*V2ActivitiesActivityRecordsPost200Response, *http.Response, error) {
 	var (
 		localVarHTTPMethod  = http.MethodPost
 		localVarPostBody    interface{}
 		formFiles           []formFile
-		localVarReturnValue *V2ActivitiesActivityRecordsPut200Response
+		localVarReturnValue *V2ActivitiesActivityRecordsPost200Response
 	)
 
 	localBasePath, err := a.client.cfg.ServerURLWithContext(r.ctx, "ActivityRecordsAPIService.V2ActivitiesActivityRecordsPost")
@@ -349,6 +347,7 @@ type ApiV2ActivitiesActivityRecordsPutRequest struct {
 	activity                                   string
 	matchingAttribute                          *string
 	v2ObjectsObjectRecordsRecordIdPatchRequest *V2ObjectsObjectRecordsRecordIdPatchRequest
+	multiselectValues                          *string
 }
 
 func (r ApiV2ActivitiesActivityRecordsPutRequest) MatchingAttribute(matchingAttribute string) ApiV2ActivitiesActivityRecordsPutRequest {
@@ -361,6 +360,11 @@ func (r ApiV2ActivitiesActivityRecordsPutRequest) V2ObjectsObjectRecordsRecordId
 	return r
 }
 
+func (r ApiV2ActivitiesActivityRecordsPutRequest) MultiselectValues(multiselectValues string) ApiV2ActivitiesActivityRecordsPutRequest {
+	r.multiselectValues = &multiselectValues
+	return r
+}
+
 func (r ApiV2ActivitiesActivityRecordsPutRequest) Execute() (*V2ActivitiesActivityRecordsPut200Response, *http.Response, error) {
 	return r.ApiService.V2ActivitiesActivityRecordsPutExecute(r)
 }
@@ -369,8 +373,6 @@ func (r ApiV2ActivitiesActivityRecordsPutRequest) Execute() (*V2ActivitiesActivi
 V2ActivitiesActivityRecordsPut Upsert an activity record
 
 Use this endpoint to create or update an activity record. A matching attribute is used to search for existing activity records. If a record is found with the same value for the matching attribute, that record will be updated. If no record with the same value for the matching attribute is found, a new record will be created instead. If you would like to avoid matching, please use the [Create activity record endpoint](/rest-api/endpoint-reference/activity-records/create-an-activity-record).
-
-If the matching attribute is a multiselect attribute, new values will be added and existing values will not be deleted. For any other multiselect attribute, all values will be either created or deleted as necessary to match the list of supplied values.
 
 This endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.
 
@@ -420,6 +422,9 @@ func (a *ActivityRecordsAPIService) V2ActivitiesActivityRecordsPutExecute(r ApiV
 	}
 
 	parameterAddToHeaderOrQuery(localVarQueryParams, "matching_attribute", r.matchingAttribute, "form", "")
+	if r.multiselectValues != nil {
+		parameterAddToHeaderOrQuery(localVarQueryParams, "multiselect_values", r.multiselectValues, "form", "")
+	}
 	// to determine the Content-Type header
 	localVarHTTPContentTypes := []string{"application/json"}
 
@@ -814,7 +819,7 @@ type ApiV2ActivitiesActivityRecordsRecordIdGetRequest struct {
 	recordId   string
 }
 
-func (r ApiV2ActivitiesActivityRecordsRecordIdGetRequest) Execute() (*V2ActivitiesActivityRecordsPut200Response, *http.Response, error) {
+func (r ApiV2ActivitiesActivityRecordsRecordIdGetRequest) Execute() (*V2ActivitiesActivityRecordsPost200Response, *http.Response, error) {
 	return r.ApiService.V2ActivitiesActivityRecordsRecordIdGetExecute(r)
 }
 
@@ -845,13 +850,13 @@ func (a *ActivityRecordsAPIService) V2ActivitiesActivityRecordsRecordIdGet(ctx c
 
 // Execute executes the request
 //
-//	@return V2ActivitiesActivityRecordsPut200Response
-func (a *ActivityRecordsAPIService) V2ActivitiesActivityRecordsRecordIdGetExecute(r ApiV2ActivitiesActivityRecordsRecordIdGetRequest) (*V2ActivitiesActivityRecordsPut200Response, *http.Response, error) {
+//	@return V2ActivitiesActivityRecordsPost200Response
+func (a *ActivityRecordsAPIService) V2ActivitiesActivityRecordsRecordIdGetExecute(r ApiV2ActivitiesActivityRecordsRecordIdGetRequest) (*V2ActivitiesActivityRecordsPost200Response, *http.Response, error) {
 	var (
 		localVarHTTPMethod  = http.MethodGet
 		localVarPostBody    interface{}
 		formFiles           []formFile
-		localVarReturnValue *V2ActivitiesActivityRecordsPut200Response
+		localVarReturnValue *V2ActivitiesActivityRecordsPost200Response
 	)
 
 	localBasePath, err := a.client.cfg.ServerURLWithContext(r.ctx, "ActivityRecordsAPIService.V2ActivitiesActivityRecordsRecordIdGet")
@@ -955,7 +960,7 @@ func (r ApiV2ActivitiesActivityRecordsRecordIdPatchRequest) V2ObjectsObjectRecor
 	return r
 }
 
-func (r ApiV2ActivitiesActivityRecordsRecordIdPatchRequest) Execute() (*V2ActivitiesActivityRecordsPut200Response, *http.Response, error) {
+func (r ApiV2ActivitiesActivityRecordsRecordIdPatchRequest) Execute() (*V2ActivitiesActivityRecordsPost200Response, *http.Response, error) {
 	return r.ApiService.V2ActivitiesActivityRecordsRecordIdPatchExecute(r)
 }
 
@@ -986,13 +991,13 @@ func (a *ActivityRecordsAPIService) V2ActivitiesActivityRecordsRecordIdPatch(ctx
 
 // Execute executes the request
 //
-//	@return V2ActivitiesActivityRecordsPut200Response
-func (a *ActivityRecordsAPIService) V2ActivitiesActivityRecordsRecordIdPatchExecute(r ApiV2ActivitiesActivityRecordsRecordIdPatchRequest) (*V2ActivitiesActivityRecordsPut200Response, *http.Response, error) {
+//	@return V2ActivitiesActivityRecordsPost200Response
+func (a *ActivityRecordsAPIService) V2ActivitiesActivityRecordsRecordIdPatchExecute(r ApiV2ActivitiesActivityRecordsRecordIdPatchRequest) (*V2ActivitiesActivityRecordsPost200Response, *http.Response, error) {
 	var (
 		localVarHTTPMethod  = http.MethodPatch
 		localVarPostBody    interface{}
 		formFiles           []formFile
-		localVarReturnValue *V2ActivitiesActivityRecordsPut200Response
+		localVarReturnValue *V2ActivitiesActivityRecordsPost200Response
 	)
 
 	localBasePath, err := a.client.cfg.ServerURLWithContext(r.ctx, "ActivityRecordsAPIService.V2ActivitiesActivityRecordsRecordIdPatch")
@@ -1123,7 +1128,7 @@ func (r ApiV2ActivitiesActivityRecordsRecordIdPutRequest) V2ObjectsObjectRecords
 	return r
 }
 
-func (r ApiV2ActivitiesActivityRecordsRecordIdPutRequest) Execute() (*V2ActivitiesActivityRecordsPut200Response, *http.Response, error) {
+func (r ApiV2ActivitiesActivityRecordsRecordIdPutRequest) Execute() (*V2ActivitiesActivityRecordsPost200Response, *http.Response, error) {
 	return r.ApiService.V2ActivitiesActivityRecordsRecordIdPutExecute(r)
 }
 
@@ -1154,13 +1159,13 @@ func (a *ActivityRecordsAPIService) V2ActivitiesActivityRecordsRecordIdPut(ctx c
 
 // Execute executes the request
 //
-//	@return V2ActivitiesActivityRecordsPut200Response
-func (a *ActivityRecordsAPIService) V2ActivitiesActivityRecordsRecordIdPutExecute(r ApiV2ActivitiesActivityRecordsRecordIdPutRequest) (*V2ActivitiesActivityRecordsPut200Response, *http.Response, error) {
+//	@return V2ActivitiesActivityRecordsPost200Response
+func (a *ActivityRecordsAPIService) V2ActivitiesActivityRecordsRecordIdPutExecute(r ApiV2ActivitiesActivityRecordsRecordIdPutRequest) (*V2ActivitiesActivityRecordsPost200Response, *http.Response, error) {
 	var (
 		localVarHTTPMethod  = http.MethodPut
 		localVarPostBody    interface{}
 		formFiles           []formFile
-		localVarReturnValue *V2ActivitiesActivityRecordsPut200Response
+		localVarReturnValue *V2ActivitiesActivityRecordsPost200Response
 	)
 
 	localBasePath, err := a.client.cfg.ServerURLWithContext(r.ctx, "ActivityRecordsAPIService.V2ActivitiesActivityRecordsRecordIdPut")

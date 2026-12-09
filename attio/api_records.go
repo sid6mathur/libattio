@@ -67,15 +67,13 @@ type RecordsAPI interface {
 	V2ObjectsObjectRecordsPost(ctx context.Context, object string) ApiV2ObjectsObjectRecordsPostRequest
 
 	// V2ObjectsObjectRecordsPostExecute executes the request
-	//  @return V2ObjectsObjectRecordsPut200Response
-	V2ObjectsObjectRecordsPostExecute(r ApiV2ObjectsObjectRecordsPostRequest) (*V2ObjectsObjectRecordsPut200Response, *http.Response, error)
+	//  @return V2ObjectsObjectRecordsPost200Response
+	V2ObjectsObjectRecordsPostExecute(r ApiV2ObjectsObjectRecordsPostRequest) (*V2ObjectsObjectRecordsPost200Response, *http.Response, error)
 
 	/*
 			V2ObjectsObjectRecordsPut Upsert a record
 
 			Use this endpoint to create or update people, companies and other records. A matching attribute is used to search for existing records. If a record is found with the same value for the matching attribute, that record will be updated. If no record with the same value for the matching attribute is found, a new record will be created instead. If you would like to avoid matching, please use the [Create record endpoint](/rest-api/endpoint-reference/records/create-a-record).
-
-		If the matching attribute is a multiselect attribute, new values will be added and existing values will not be deleted. For any other multiselect attribute, all values will be either created or deleted as necessary to match the list of supplied values.
 
 		Required scopes: `record_permission:read-write`, `object_configuration:read`.
 
@@ -217,8 +215,8 @@ type RecordsAPI interface {
 	V2ObjectsObjectRecordsRecordIdGet(ctx context.Context, object string, recordId string) ApiV2ObjectsObjectRecordsRecordIdGetRequest
 
 	// V2ObjectsObjectRecordsRecordIdGetExecute executes the request
-	//  @return V2ObjectsObjectRecordsPut200Response
-	V2ObjectsObjectRecordsRecordIdGetExecute(r ApiV2ObjectsObjectRecordsRecordIdGetRequest) (*V2ObjectsObjectRecordsPut200Response, *http.Response, error)
+	//  @return V2ObjectsObjectRecordsPost200Response
+	V2ObjectsObjectRecordsRecordIdGetExecute(r ApiV2ObjectsObjectRecordsRecordIdGetRequest) (*V2ObjectsObjectRecordsPost200Response, *http.Response, error)
 
 	/*
 			V2ObjectsObjectRecordsRecordIdPatch Update a record (append multiselect values)
@@ -237,8 +235,8 @@ type RecordsAPI interface {
 	V2ObjectsObjectRecordsRecordIdPatch(ctx context.Context, object string, recordId string) ApiV2ObjectsObjectRecordsRecordIdPatchRequest
 
 	// V2ObjectsObjectRecordsRecordIdPatchExecute executes the request
-	//  @return V2ObjectsObjectRecordsPut200Response
-	V2ObjectsObjectRecordsRecordIdPatchExecute(r ApiV2ObjectsObjectRecordsRecordIdPatchRequest) (*V2ObjectsObjectRecordsPut200Response, *http.Response, error)
+	//  @return V2ObjectsObjectRecordsPost200Response
+	V2ObjectsObjectRecordsRecordIdPatchExecute(r ApiV2ObjectsObjectRecordsRecordIdPatchRequest) (*V2ObjectsObjectRecordsPost200Response, *http.Response, error)
 
 	/*
 			V2ObjectsObjectRecordsRecordIdPut Update a record (overwrite multiselect values)
@@ -257,8 +255,8 @@ type RecordsAPI interface {
 	V2ObjectsObjectRecordsRecordIdPut(ctx context.Context, object string, recordId string) ApiV2ObjectsObjectRecordsRecordIdPutRequest
 
 	// V2ObjectsObjectRecordsRecordIdPutExecute executes the request
-	//  @return V2ObjectsObjectRecordsPut200Response
-	V2ObjectsObjectRecordsRecordIdPutExecute(r ApiV2ObjectsObjectRecordsRecordIdPutRequest) (*V2ObjectsObjectRecordsPut200Response, *http.Response, error)
+	//  @return V2ObjectsObjectRecordsPost200Response
+	V2ObjectsObjectRecordsRecordIdPutExecute(r ApiV2ObjectsObjectRecordsRecordIdPutRequest) (*V2ObjectsObjectRecordsPost200Response, *http.Response, error)
 
 	/*
 			V2ObjectsRecordsSearchPost Search records
@@ -459,7 +457,7 @@ func (r ApiV2ObjectsObjectRecordsPostRequest) V2ObjectsObjectRecordsPostRequest(
 	return r
 }
 
-func (r ApiV2ObjectsObjectRecordsPostRequest) Execute() (*V2ObjectsObjectRecordsPut200Response, *http.Response, error) {
+func (r ApiV2ObjectsObjectRecordsPostRequest) Execute() (*V2ObjectsObjectRecordsPost200Response, *http.Response, error) {
 	return r.ApiService.V2ObjectsObjectRecordsPostExecute(r)
 }
 
@@ -486,13 +484,13 @@ func (a *RecordsAPIService) V2ObjectsObjectRecordsPost(ctx context.Context, obje
 
 // Execute executes the request
 //
-//	@return V2ObjectsObjectRecordsPut200Response
-func (a *RecordsAPIService) V2ObjectsObjectRecordsPostExecute(r ApiV2ObjectsObjectRecordsPostRequest) (*V2ObjectsObjectRecordsPut200Response, *http.Response, error) {
+//	@return V2ObjectsObjectRecordsPost200Response
+func (a *RecordsAPIService) V2ObjectsObjectRecordsPostExecute(r ApiV2ObjectsObjectRecordsPostRequest) (*V2ObjectsObjectRecordsPost200Response, *http.Response, error) {
 	var (
 		localVarHTTPMethod  = http.MethodPost
 		localVarPostBody    interface{}
 		formFiles           []formFile
-		localVarReturnValue *V2ObjectsObjectRecordsPut200Response
+		localVarReturnValue *V2ObjectsObjectRecordsPost200Response
 	)
 
 	localBasePath, err := a.client.cfg.ServerURLWithContext(r.ctx, "RecordsAPIService.V2ObjectsObjectRecordsPost")
@@ -615,6 +613,7 @@ type ApiV2ObjectsObjectRecordsPutRequest struct {
 	object                           string
 	matchingAttribute                *string
 	v2ObjectsObjectRecordsPutRequest *V2ObjectsObjectRecordsPutRequest
+	multiselectValues                *string
 }
 
 func (r ApiV2ObjectsObjectRecordsPutRequest) MatchingAttribute(matchingAttribute string) ApiV2ObjectsObjectRecordsPutRequest {
@@ -627,6 +626,11 @@ func (r ApiV2ObjectsObjectRecordsPutRequest) V2ObjectsObjectRecordsPutRequest(v2
 	return r
 }
 
+func (r ApiV2ObjectsObjectRecordsPutRequest) MultiselectValues(multiselectValues string) ApiV2ObjectsObjectRecordsPutRequest {
+	r.multiselectValues = &multiselectValues
+	return r
+}
+
 func (r ApiV2ObjectsObjectRecordsPutRequest) Execute() (*V2ObjectsObjectRecordsPut200Response, *http.Response, error) {
 	return r.ApiService.V2ObjectsObjectRecordsPutExecute(r)
 }
@@ -635,8 +639,6 @@ func (r ApiV2ObjectsObjectRecordsPutRequest) Execute() (*V2ObjectsObjectRecordsP
 V2ObjectsObjectRecordsPut Upsert a record
 
 Use this endpoint to create or update people, companies and other records. A matching attribute is used to search for existing records. If a record is found with the same value for the matching attribute, that record will be updated. If no record with the same value for the matching attribute is found, a new record will be created instead. If you would like to avoid matching, please use the [Create record endpoint](/rest-api/endpoint-reference/records/create-a-record).
-
-If the matching attribute is a multiselect attribute, new values will be added and existing values will not be deleted. For any other multiselect attribute, all values will be either created or deleted as necessary to match the list of supplied values.
 
 Required scopes: `record_permission:read-write`, `object_configuration:read`.
 
@@ -684,6 +686,9 @@ func (a *RecordsAPIService) V2ObjectsObjectRecordsPutExecute(r ApiV2ObjectsObjec
 	}
 
 	parameterAddToHeaderOrQuery(localVarQueryParams, "matching_attribute", r.matchingAttribute, "form", "")
+	if r.multiselectValues != nil {
+		parameterAddToHeaderOrQuery(localVarQueryParams, "multiselect_values", r.multiselectValues, "form", "")
+	}
 	// to determine the Content-Type header
 	localVarHTTPContentTypes := []string{"application/json"}
 
@@ -1528,7 +1533,7 @@ type ApiV2ObjectsObjectRecordsRecordIdGetRequest struct {
 	recordId   string
 }
 
-func (r ApiV2ObjectsObjectRecordsRecordIdGetRequest) Execute() (*V2ObjectsObjectRecordsPut200Response, *http.Response, error) {
+func (r ApiV2ObjectsObjectRecordsRecordIdGetRequest) Execute() (*V2ObjectsObjectRecordsPost200Response, *http.Response, error) {
 	return r.ApiService.V2ObjectsObjectRecordsRecordIdGetExecute(r)
 }
 
@@ -1557,13 +1562,13 @@ func (a *RecordsAPIService) V2ObjectsObjectRecordsRecordIdGet(ctx context.Contex
 
 // Execute executes the request
 //
-//	@return V2ObjectsObjectRecordsPut200Response
-func (a *RecordsAPIService) V2ObjectsObjectRecordsRecordIdGetExecute(r ApiV2ObjectsObjectRecordsRecordIdGetRequest) (*V2ObjectsObjectRecordsPut200Response, *http.Response, error) {
+//	@return V2ObjectsObjectRecordsPost200Response
+func (a *RecordsAPIService) V2ObjectsObjectRecordsRecordIdGetExecute(r ApiV2ObjectsObjectRecordsRecordIdGetRequest) (*V2ObjectsObjectRecordsPost200Response, *http.Response, error) {
 	var (
 		localVarHTTPMethod  = http.MethodGet
 		localVarPostBody    interface{}
 		formFiles           []formFile
-		localVarReturnValue *V2ObjectsObjectRecordsPut200Response
+		localVarReturnValue *V2ObjectsObjectRecordsPost200Response
 	)
 
 	localBasePath, err := a.client.cfg.ServerURLWithContext(r.ctx, "RecordsAPIService.V2ObjectsObjectRecordsRecordIdGet")
@@ -1656,7 +1661,7 @@ func (r ApiV2ObjectsObjectRecordsRecordIdPatchRequest) V2ObjectsObjectRecordsRec
 	return r
 }
 
-func (r ApiV2ObjectsObjectRecordsRecordIdPatchRequest) Execute() (*V2ObjectsObjectRecordsPut200Response, *http.Response, error) {
+func (r ApiV2ObjectsObjectRecordsRecordIdPatchRequest) Execute() (*V2ObjectsObjectRecordsPost200Response, *http.Response, error) {
 	return r.ApiService.V2ObjectsObjectRecordsRecordIdPatchExecute(r)
 }
 
@@ -1685,13 +1690,13 @@ func (a *RecordsAPIService) V2ObjectsObjectRecordsRecordIdPatch(ctx context.Cont
 
 // Execute executes the request
 //
-//	@return V2ObjectsObjectRecordsPut200Response
-func (a *RecordsAPIService) V2ObjectsObjectRecordsRecordIdPatchExecute(r ApiV2ObjectsObjectRecordsRecordIdPatchRequest) (*V2ObjectsObjectRecordsPut200Response, *http.Response, error) {
+//	@return V2ObjectsObjectRecordsPost200Response
+func (a *RecordsAPIService) V2ObjectsObjectRecordsRecordIdPatchExecute(r ApiV2ObjectsObjectRecordsRecordIdPatchRequest) (*V2ObjectsObjectRecordsPost200Response, *http.Response, error) {
 	var (
 		localVarHTTPMethod  = http.MethodPatch
 		localVarPostBody    interface{}
 		formFiles           []formFile
-		localVarReturnValue *V2ObjectsObjectRecordsPut200Response
+		localVarReturnValue *V2ObjectsObjectRecordsPost200Response
 	)
 
 	localBasePath, err := a.client.cfg.ServerURLWithContext(r.ctx, "RecordsAPIService.V2ObjectsObjectRecordsRecordIdPatch")
@@ -1822,7 +1827,7 @@ func (r ApiV2ObjectsObjectRecordsRecordIdPutRequest) V2ObjectsObjectRecordsPutRe
 	return r
 }
 
-func (r ApiV2ObjectsObjectRecordsRecordIdPutRequest) Execute() (*V2ObjectsObjectRecordsPut200Response, *http.Response, error) {
+func (r ApiV2ObjectsObjectRecordsRecordIdPutRequest) Execute() (*V2ObjectsObjectRecordsPost200Response, *http.Response, error) {
 	return r.ApiService.V2ObjectsObjectRecordsRecordIdPutExecute(r)
 }
 
@@ -1851,13 +1856,13 @@ func (a *RecordsAPIService) V2ObjectsObjectRecordsRecordIdPut(ctx context.Contex
 
 // Execute executes the request
 //
-//	@return V2ObjectsObjectRecordsPut200Response
-func (a *RecordsAPIService) V2ObjectsObjectRecordsRecordIdPutExecute(r ApiV2ObjectsObjectRecordsRecordIdPutRequest) (*V2ObjectsObjectRecordsPut200Response, *http.Response, error) {
+//	@return V2ObjectsObjectRecordsPost200Response
+func (a *RecordsAPIService) V2ObjectsObjectRecordsRecordIdPutExecute(r ApiV2ObjectsObjectRecordsRecordIdPutRequest) (*V2ObjectsObjectRecordsPost200Response, *http.Response, error) {
 	var (
 		localVarHTTPMethod  = http.MethodPut
 		localVarPostBody    interface{}
 		formFiles           []formFile
-		localVarReturnValue *V2ObjectsObjectRecordsPut200Response
+		localVarReturnValue *V2ObjectsObjectRecordsPost200Response
 	)
 
 	localBasePath, err := a.client.cfg.ServerURLWithContext(r.ctx, "RecordsAPIService.V2ObjectsObjectRecordsRecordIdPut")
