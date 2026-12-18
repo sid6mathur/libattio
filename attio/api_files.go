@@ -28,8 +28,6 @@ type FilesAPI interface {
 
 			Delete a single file by ID. Deleting a folder will delete all of its descendants.
 
-		This endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.
-
 		Required scopes: `file:read-write`, `object_configuration:read`, `record_permission:read`.
 
 		Supported token levels: `workspace`, `user`.
@@ -49,8 +47,6 @@ type FilesAPI interface {
 
 			Downloads a file by redirecting to a signed URL.
 
-		This endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.
-
 		Required scopes: `object_configuration:read`, `record_permission:read`, `file:read`.
 
 		Supported token levels: `workspace`, `user`.
@@ -68,8 +64,6 @@ type FilesAPI interface {
 			V2FilesFileIdGet Get a file
 
 			Get a single file entry by ID.
-
-		This endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.
 
 		Required scopes: `file:read`, `object_configuration:read`, `record_permission:read`.
 
@@ -90,8 +84,6 @@ type FilesAPI interface {
 
 			Lists internal files, externally connected files and folders for a specific record. Use the `object` and `record_id` query parameters to specify the record. Optional query parameters may be provided to filter results by storage provider or parent folder.
 
-		This endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.
-
 		Required scopes: `object_configuration:read`, `record_permission:read`, `file:read`.
 
 		Supported token levels: `workspace`, `user`.
@@ -109,8 +101,6 @@ type FilesAPI interface {
 			V2FilesPost Create a folder
 
 			Creates a native folder entry or a connected file/folder entry on an object record.
-
-		This endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.
 
 		Required scopes: `file:read-write`, `object_configuration:read`, `record_permission:read`.
 
@@ -131,8 +121,6 @@ type FilesAPI interface {
 			Uploads a file to native Attio storage for a record. Send multipart/form-data with a single binary field named `file` together with the body fields `object`, `record_id`, and optional `parent_folder_id`. Maximum file size is 50 MB.
 
 		This endpoint is rate limited to 1 request per second.
-
-		This endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.
 
 		Required scopes: `file:read-write`, `object_configuration:read`, `record_permission:read`.
 
@@ -165,8 +153,6 @@ func (r ApiV2FilesFileIdDeleteRequest) Execute() (map[string]interface{}, *http.
 V2FilesFileIdDelete Delete a file
 
 Delete a single file by ID. Deleting a folder will delete all of its descendants.
-
-This endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.
 
 Required scopes: `file:read-write`, `object_configuration:read`, `record_permission:read`.
 
@@ -286,8 +272,6 @@ V2FilesFileIdDownloadGet Download a file
 
 Downloads a file by redirecting to a signed URL.
 
-This endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.
-
 Required scopes: `object_configuration:read`, `record_permission:read`, `file:read`.
 
 Supported token levels: `workspace`, `user`.
@@ -393,8 +377,6 @@ func (r ApiV2FilesFileIdGetRequest) Execute() (*V2FilesFileIdGet200Response, *ht
 V2FilesFileIdGet Get a file
 
 Get a single file entry by ID.
-
-This endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.
 
 Required scopes: `file:read`, `object_configuration:read`, `record_permission:read`.
 
@@ -549,8 +531,6 @@ V2FilesGet List files
 
 Lists internal files, externally connected files and folders for a specific record. Use the `object` and `record_id` query parameters to specify the record. Optional query parameters may be provided to filter results by storage provider or parent folder.
 
-This endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.
-
 Required scopes: `object_configuration:read`, `record_permission:read`, `file:read`.
 
 Supported token levels: `workspace`, `user`.
@@ -687,8 +667,6 @@ func (r ApiV2FilesPostRequest) Execute() (*V2FilesPost200Response, *http.Respons
 V2FilesPost Create a folder
 
 Creates a native folder entry or a connected file/folder entry on an object record.
-
-This endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.
 
 Required scopes: `file:read-write`, `object_configuration:read`, `record_permission:read`.
 
@@ -828,8 +806,6 @@ V2FilesUploadPost Upload a file
 Uploads a file to native Attio storage for a record. Send multipart/form-data with a single binary field named `file` together with the body fields `object`, `record_id`, and optional `parent_folder_id`. Maximum file size is 50 MB.
 
 This endpoint is rate limited to 1 request per second.
-
-This endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.
 
 Required scopes: `file:read-write`, `object_configuration:read`, `record_permission:read`.
 

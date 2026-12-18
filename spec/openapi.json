@@ -69190,7 +69190,7 @@
     "/v2/files": {
       "get": {
         "summary": "List files",
-        "description": "Lists internal files, externally connected files and folders for a specific record. Use the `object` and `record_id` query parameters to specify the record. Optional query parameters may be provided to filter results by storage provider or parent folder.\n\nThis endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.\n\nRequired scopes: `object_configuration:read`, `record_permission:read`, `file:read`.\n\nSupported token levels: `workspace`, `user`.",
+        "description": "Lists internal files, externally connected files and folders for a specific record. Use the `object` and `record_id` query parameters to specify the record. Optional query parameters may be provided to filter results by storage provider or parent folder.\n\nRequired scopes: `object_configuration:read`, `record_permission:read`, `file:read`.\n\nSupported token levels: `workspace`, `user`.",
         "tags": [
           "Files"
         ],
@@ -69203,11 +69203,6 @@
             ]
           }
         ],
-        "x-mint": {
-          "metadata": {
-            "tag": "BETA"
-          }
-        },
         "parameters": [
           {
             "schema": {
@@ -69341,7 +69336,7 @@
       },
       "post": {
         "summary": "Create a folder",
-        "description": "Creates a native folder entry or a connected file/folder entry on an object record.\n\nThis endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.\n\nRequired scopes: `file:read-write`, `object_configuration:read`, `record_permission:read`.\n\nSupported token levels: `workspace`, `user`.",
+        "description": "Creates a native folder entry or a connected file/folder entry on an object record.\n\nRequired scopes: `file:read-write`, `object_configuration:read`, `record_permission:read`.\n\nSupported token levels: `workspace`, `user`.",
         "tags": [
           "Files"
         ],
@@ -69354,11 +69349,6 @@
             ]
           }
         ],
-        "x-mint": {
-          "metadata": {
-            "tag": "BETA"
-          }
-        },
         "requestBody": {
           "required": true,
           "content": {
@@ -69571,7 +69561,7 @@
     "/v2/files/upload": {
       "post": {
         "summary": "Upload a file",
-        "description": "Uploads a file to native Attio storage for a record. Send multipart/form-data with a single binary field named `file` together with the body fields `object`, `record_id`, and optional `parent_folder_id`. Maximum file size is 50 MB.\n\nThis endpoint is rate limited to 1 request per second.\n\nThis endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.\n\nRequired scopes: `file:read-write`, `object_configuration:read`, `record_permission:read`.\n\nSupported token levels: `workspace`, `user`.",
+        "description": "Uploads a file to native Attio storage for a record. Send multipart/form-data with a single binary field named `file` together with the body fields `object`, `record_id`, and optional `parent_folder_id`. Maximum file size is 50 MB.\n\nThis endpoint is rate limited to 1 request per second.\n\nRequired scopes: `file:read-write`, `object_configuration:read`, `record_permission:read`.\n\nSupported token levels: `workspace`, `user`.",
         "tags": [
           "Files"
         ],
@@ -69584,11 +69574,6 @@
             ]
           }
         ],
-        "x-mint": {
-          "metadata": {
-            "tag": "BETA"
-          }
-        },
         "requestBody": {
           "required": true,
           "content": {
@@ -69704,7 +69689,7 @@
     "/v2/files/{file_id}": {
       "get": {
         "summary": "Get a file",
-        "description": "Get a single file entry by ID.\n\nThis endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.\n\nRequired scopes: `file:read`, `object_configuration:read`, `record_permission:read`.\n\nSupported token levels: `workspace`, `user`.",
+        "description": "Get a single file entry by ID.\n\nRequired scopes: `file:read`, `object_configuration:read`, `record_permission:read`.\n\nSupported token levels: `workspace`, `user`.",
         "tags": [
           "Files"
         ],
@@ -69717,11 +69702,6 @@
             ]
           }
         ],
-        "x-mint": {
-          "metadata": {
-            "tag": "BETA"
-          }
-        },
         "parameters": [
           {
             "schema": {
@@ -69829,7 +69809,7 @@
       },
       "delete": {
         "summary": "Delete a file",
-        "description": "Delete a single file by ID. Deleting a folder will delete all of its descendants.\n\nThis endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.\n\nRequired scopes: `file:read-write`, `object_configuration:read`, `record_permission:read`.\n\nSupported token levels: `workspace`, `user`.",
+        "description": "Delete a single file by ID. Deleting a folder will delete all of its descendants.\n\nRequired scopes: `file:read-write`, `object_configuration:read`, `record_permission:read`.\n\nSupported token levels: `workspace`, `user`.",
         "tags": [
           "Files"
         ],
@@ -69842,11 +69822,6 @@
             ]
           }
         ],
-        "x-mint": {
-          "metadata": {
-            "tag": "BETA"
-          }
-        },
         "parameters": [
           {
             "schema": {
@@ -69918,7 +69893,7 @@
     "/v2/files/{file_id}/download": {
       "get": {
         "summary": "Download a file",
-        "description": "Downloads a file by redirecting to a signed URL.\n\nThis endpoint is in beta. We will aim to avoid breaking changes, but small updates may be made as we roll out to more users.\n\nRequired scopes: `object_configuration:read`, `record_permission:read`, `file:read`.\n\nSupported token levels: `workspace`, `user`.",
+        "description": "Downloads a file by redirecting to a signed URL.\n\nRequired scopes: `object_configuration:read`, `record_permission:read`, `file:read`.\n\nSupported token levels: `workspace`, `user`.",
         "tags": [
           "Files"
         ],
@@ -69931,11 +69906,6 @@
             ]
           }
         ],
-        "x-mint": {
-          "metadata": {
-            "tag": "BETA"
-          }
-        },
         "parameters": [
           {
             "schema": {
